@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hafsa</title>
+
+    <!-- CSS EXTERNE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CSS INTERNE -->
+<style>
+:root {
+  --marron-dark: #412020;
+  --marron-primary: #C19A80;
+  --marron-light: #ECDCBF;
+  --marron-accent: #A88481;
+  --white: #ffffff;
+  --text-gray: #5C4033;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid var(--marron-light);
+  padding: 15px;
+  text-align: left;
+}
+th {
+  background: var(--marron-primary);
+  color: white;
+}
+tr:nth-child(even) {
+  background: #f5efea;
+}
+footer {
+  background: var(--marron-dark);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+</style>
+</head>
+<body id="top">
+<div class="qr-code-box">
+<img src="qr-code.jpg" alt="QR Code GitHub">
+<span>GITHUB</span>
+</div>
+<header>
+<img src="mee.jpeg" class="profile-img" alt="Photo de profil Hafsa">
+<h1 class="titre-page">Hafsa EL MERZOUKI</h1>
+</header>
+<nav>
+<ul>
+<li><a href="#presentation">Accueil</a></li>
+<li><a href="#realisations">Projets</a></li>
+<li><a href="#donnees">Compétences</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<main>
+<section id="presentation">
+<h2>À propos</h2>
+<p>Étudiante passionnée par la donnée, spécialisée dans la construction de pipelines, la gestion des bases de données et le traitement de données à grande échelle.</p>
+</section>
+<section id="realisations">
+<h2>📊 Projets</h2>
+<div class="project-item">
+<h3>1️⃣ Pipeline ETL avec Python</h3>
+<p>Extraction de données CSV, nettoyage avec Pandas, transformation et chargement automatique dans une base PostgreSQL.</p>
+</div>
+<div class="project-item">
+<h3>2️⃣ Analyse de Logs Serveur</h3>
+<p>Traitement de fichiers logs volumineux pour détecter les erreurs, analyser le trafic et générer des statistiques.</p>
+</div>
+<div class="project-item">
+<h3>3️⃣ Base de données Étudiants</h3>
+<p>Conception d'un schéma relationnel SQL avec requêtes avancées (JOIN, GROUP BY, INDEX).</p>
+</div>
+<div class="project-item">
+<h3>4️⃣ Automatisation avec Python</h3>
+<p>Scripts automatisés pour nettoyage de fichiers, renommage, planification de tâches et reporting.</p>
+</div>
+</section>
+<section id="donnees">
+<h2>📈 Compétences Techniques</h2>
+<table>
+<tr><th>Technologie</th><th>Domaine</th><th>Niveau</th></tr>
+<tr><td>C</td><td>Programmation</td><td>Intermédiaire</td></tr>
+<tr><td>Python</td><td>Data / Automation</td><td>Avancé</td></tr>
+<tr><td>HTML</td><td>Web</td><td>Avancé</td></tr>
+<tr><td>CSS</td><td>Design</td><td>Avancé</td></tr>
+<tr><td>JavaScript</td><td>Web interactif</td><td>Intermédiaire</td></tr>
+<tr><td>SQL</td><td>Bases de données</td><td>Avancé</td></tr>
+</table>
+</section>
+<section id="contact">
+<h2>📩 Contact</h2>
+<a href="mailto:hafsa.el-merzouki@esi.ac.ma" style="text-decoration:none;">
+<button style="background-color: var(--marron-primary);color:white;border:none;padding:12px 24px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:16px;">
+✉ M'envoyer un e-mail
+</button>
+</a>
+</section>
+</main>
+    <!-- BOUTON RETOUR EN HAUT -->
+    <a href="#top" class="top-btn">revenir en haut</a>
+<footer>
+<p id="copyright">© Hafsa — Alleeeeeeeeeeeeeeeeeeez 🤍</p>
+<pre>
+  _    _          ______  _____          
+ | |  | |   /\   |  ____|/ ____|   /\    
+ | |__| |  /  \  | |__  | (___    /  \   
+ |  __  | / /\ \ |  __|  \___ \  / /\ \  
+ | |  | |/ ____ \| |     ____) |/ ____ \ 
+ |_|  |_/_/    \_\_|    |_____//_/    \_\
+     
+</pre>
+</footer>
+</body>
+</html>
